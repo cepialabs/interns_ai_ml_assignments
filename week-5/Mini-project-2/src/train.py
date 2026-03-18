@@ -45,6 +45,8 @@ from .eda import run_eda
 from .risk import probability_to_risk_score, risk_category_from_score
 
 
+import utils.transport
+import utils.session
 def build_preprocessor(X_train: pd.DataFrame) -> ColumnTransformer:
     """Build preprocessing transformer with imputation, scaling and encoding."""
     numeric_features = [col for col in X_train.columns if col != GEOGRAPHY_COLUMN]
